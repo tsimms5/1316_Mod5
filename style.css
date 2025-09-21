@@ -1,0 +1,59 @@
+
+/* Basic page styling */
+:root {
+  --ink: #1b1b1b;
+  --muted: #666;
+  --accent: #3aa17e;  /* calm green */
+  --table-border: #cfcfcf;
+  --bg: #ffffff;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+  margin: 32px;
+  line-height: 1.6;
+}
+
+h1 { font-size: 2.2rem; margin-bottom: 10px; }
+h2 { margin-top: 28px; color: var(--accent); font-size: 1.4rem; }
+
+/* List */
+.benefits { max-width: 700px; padding-left: 24px; }
+
+/* Table */
+.med-table {
+  border-collapse: collapse;
+  margin: 12px 0 20px;
+  width: 520px;
+  max-width: 100%;
+}
+.med-table th,
+.med-table td {
+  border: 1px solid var(--table-border);
+  padding: 10px 12px;
+}
+.med-table th {
+  background: #f3f6f5;
+  text-align: left;
+}
+
+/* Iframe */
+.yt { border: 1px solid #ddd; border-radius: 10px; max-width: 100%; }
+
+/* Button + message */
+#calmBtn {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+#calmBtn:hover { filter: brightness(0.95); }
+.message { margin-top: 10px; color: var(--muted); font-style: italic; }
+

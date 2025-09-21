@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Module 5 – Meditation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <h1>8 Benefits of Meditation 🌿</h1>
+
+  <ul class="benefits">
+    <li>Reduces stress 😌</li>
+    <li>Improves focus 🎯</li>
+    <li>Promotes relaxation 🧘</li>
+    <li>Encourages emotional balance 💚</li>
+    <li>Boosts creativity 🎨</li>
+    <li>Improves sleep quality 😴</li>
+    <li>Strengthens mindfulness 🕯️</li>
+    <li>Enhances overall well-being 🌎</li>
+  </ul>
+
+  <h2>Types of Meditation</h2>
+  <table class="med-table">
+    <tr><th>Type</th><th>Typical Duration</th></tr>
+    <tr><td>Mindfulness</td><td>10–20 mins</td></tr>
+    <tr><td>Guided</td><td>15–30 mins</td></tr>
+    <tr><td>Mantra</td><td>20–40 mins</td></tr>
+  </table>
+
+  <h2>Visit Lowe's Website</h2>
+  <iframe class="yt" width="800" height="450"
+    src="https://www.lowes.com"
+    title="Lowe's Website"></iframe>
+
+  <h2>Guided Meditation Video</h2>
+  <iframe class="yt" width="800" height="450"
+    src="https://www.youtube.com/embed/inpok4MKVLM"
+    title="Guided Meditation" frameborder="0"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+    allowfullscreen></iframe>
+
+  <h2>Try a Relaxation Button</h2>
+  <button id="calmBtn" onclick="showCalm()">Click for Calm</button>
+  <p id="demo" class="message"></p>
+
+  <script>
+    function showCalm() {
+      document.getElementById('demo').textContent =
+        'Take a deep breath… Inhale peace, exhale stress. 🧘';
+    }
+  </script>
+</body>
+</html>
